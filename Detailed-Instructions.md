@@ -1,14 +1,13 @@
-# Detailed Instructions
-## 1. First-time setup
+# 1. First-time setup
 If you haven't set up your repository before, follow these instructions to get started.
 
-### Forking
+## Forking
 > When you fork this repository, you create your own copy of it on Github. This copy is called a fork.
 
 Click the `Fork` button.
 ![Fork button](https://i.imgur.com/mNwxW69.png)
 
-### Cloning
+## Cloning
 After forking the repository, you will be taken to your fork. Click `Code` and copy the Git URI.
 ![Cloning the fork](https://i.imgur.com/skYyADc.png)
 
@@ -21,13 +20,13 @@ If you don't use Eclipse, you probably know what to do from here. For the poor s
 - Leave Branch Selection as it is, and click `Next`.
 - Choose a place on your disk to store the repository, and click `Finish`.
 
-## 1. Returning setup
+# 1. Returning setup
 If you've already set up your repository, follow these instructions to update your fork.
 
-## 2. Branching
+# 2. Branching
 
-## 3. Working on the challenge
+# 3. Working on the challenge
 
-## 4. Committing and Pushing
+# 4. Committing and Pushing
 
-## 5. Opening a Pull Request
+# 5. Opening a Pull Request
