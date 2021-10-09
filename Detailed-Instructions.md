@@ -28,12 +28,12 @@ If you've set up your repository before, follow these instructions to update you
 
 - Go to your fork's page on Github.
 
-## If it says "This branch is x commit behind tactlessfish:master"
+## If it says "This branch is x commits behind..."
 - Sync your fork by clicking `Fetch upstream` → `Fetch and merge`.
 ![Fetch and merge](https://i.imgur.com/SkZS8OG.png)
 - Then, in Eclipse, right-click the root directory (`challenges`) and click `Team` → `Pull`.
 
-## If it says "This branch is even with tactlessfish:master"
+## If it says "This branch is even with..."
 - You're all set: nothing needs to be done.
 
 # 2. Branching
