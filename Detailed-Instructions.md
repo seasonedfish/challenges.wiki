@@ -71,7 +71,6 @@ Now you can start working on the challenge!
     - If you see 0 test failures, your solution works!
 
 ## 5. Opening a Pull Request
-
 - Make sure all your changes are are committed and pushed.
 - Then, go to your fork's Github page.
 - Click `Compare & pull request`.
