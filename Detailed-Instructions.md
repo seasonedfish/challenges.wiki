@@ -21,15 +21,14 @@ After forking the repository, you will be taken to your fork. Click `Code` and c
 - Choose a place on your disk to store the repository, and click `Finish`.
 
 # 1. Returning setup
-If you've set up your repository before, follow these instructions to update your fork. (Skip this if you just followed the previous section.)
+> If your copy is called a fork of the original, the original is called the *upstream* of your fork.
+
+If you've set up your repository before, follow these instructions to update your fork with the latest commits from upstream.
+(Skip this if you just followed the previous section's instructions, since you already have the latest commits.)
 
 - Go to your fork's page on Github.
 
 ## If it says "This branch is x commit behind tactlessfish:master"
-> If your copy is called a fork of the original, the original is called the *upstream* of your fork.
-> In this case, tactlessfish:master is the upstream of your fork, and it's gotten some commits since you forked it.
-> We want those updates in your fork.
-
 - Sync your fork by clicking `Fetch upstream` → `Fetch and merge`.
 ![Fetch and merge](https://i.imgur.com/SkZS8OG.png)
 - Then, in Eclipse, right-click the root directory (`challenges`) and click `Team` → `Pull`.
