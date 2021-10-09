@@ -38,6 +38,16 @@ If you've set up your repository before, follow these instructions to update you
 
 # 2. Branching
 > With Git, we can create branches to separate lines of development.
+> 
+> Think of branching as clicking "Save As". 
+> After we create a new branch,
+> we can modify the files of the repository without affecting other branches
+> until we're ready to merge our changes.
+>
+> It's considered good practice to create a new branch for each new feature,
+> as it keeps your changes organized.
+>
+> Read [here](https://www.atlassian.com/git/tutorials/using-branches) to learn more about branches.
 
 # 3. Working on the challenge
 
