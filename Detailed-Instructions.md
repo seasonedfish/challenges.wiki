@@ -8,7 +8,7 @@ Click the `Fork` button.
 ![Fork button](https://i.imgur.com/mNwxW69.png)
 
 ## Cloning
-After forking the repository, you will be taken to your fork. Click `Code` and copy the Git URI.
+After forking the repository, you will be redirected to your fork. Click `Code` and copy the Git URI.
 ![Cloning the fork](https://i.imgur.com/skYyADc.png)
 
 > If you don't use Eclipse, you probably know what to do from here. For the poor souls using Eclipse, I will explain how to clone your fork, since Eclipse somehow made this confusing.
