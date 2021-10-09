@@ -21,7 +21,7 @@ After forking the repository, you will be taken to your fork. Click `Code` and c
 - Choose a place on your disk to store the repository, and click `Finish`.
 
 # 1. Returning setup
-If you've already set up your repository, follow these instructions to update your fork.
+If you've set up your repository before, follow these instructions to update your fork. (Skip this if you just followed the previous section.)
 
 - Go to your fork's page on Github.
 
