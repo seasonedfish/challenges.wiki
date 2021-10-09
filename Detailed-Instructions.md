@@ -12,7 +12,7 @@ If you haven't set up your repository before, follow these instructions to get s
 - Click the `Fork` button.
 ![Fork button](https://i.imgur.com/mNwxW69.png)
 
-## Cloning
+### Cloning
 - After forking the repository, you will be redirected to your fork. Click `Code` and copy the Git URI.
 ![Cloning the fork](https://i.imgur.com/skYyADc.png)
 
@@ -25,7 +25,7 @@ If you haven't set up your repository before, follow these instructions to get s
 - Leave Branch Selection as it is, and click `Next`.
 - Choose a place on your disk to store the repository, and click `Finish`.
 
-# 1. Returning setup
+## 1. Returning setup
 > If your copy is called a fork of the original, the original is called the *upstream* of your fork.
 
 If you've set up your repository before, follow these instructions to update your fork with the latest commits from upstream.
@@ -33,15 +33,15 @@ If you've set up your repository before, follow these instructions to update you
 
 - Go to your fork's page on Github.
 
-## If it says "This branch is x commits behind..."
+### If it says "This branch is x commits behind..."
 - Sync your fork by clicking `Fetch upstream` → `Fetch and merge`.
 ![Fetch and merge](https://i.imgur.com/SkZS8OG.png)
 - Then, in Eclipse, right-click the root directory (`challenges`) and click `Team` → `Pull`.
 
-## If it says "This branch is even with..."
+### If it says "This branch is even with..."
 - You're all set: nothing needs to be done.
 
-# 2. Branching
+## 2. Branching
 > With Git, we can create branches to separate lines of development.
 > 
 > Think of branching as clicking "Save As". 
@@ -60,8 +60,8 @@ Branch names are conventionally `kebab-case` and describe the branch's goal,
 e.g. `solve-challenge1`.
 - Click `Finish`.
 
-# 3. Working on the challenge
+## 3. Working on the challenge
 
-# 4. Committing and Pushing
+## 4. Committing and Pushing
 
-# 5. Opening a Pull Request
+## 5. Opening a Pull Request
