@@ -70,10 +70,18 @@ Now you can start working on the challenge!
     - Run the test class as a JUnit Test.
     - If you see 0 test failures, your solution works!
 
-## 5. Opening a Pull Request
+## 4. Opening a pull request
 - Make sure all your changes are are committed and pushed.
 - Then, go to your fork's Github page.
 - Click `Compare & pull request`.
 ![Compare & pull request](https://i.imgur.com/feRNkPO.png)
 - You will be redirected to a page where you can add a title and comment to the pull request.
 When you're ready, click `Create pull request`.
+
+## Epilogue
+Congratulations, you have learned the GitHub Standard Fork & Pull Request Workflow! As mentioned earlier, this method is used by many open-source contributors. In general, it can be summed up as:
+
+1. Creating a fork and cloning it
+2. Creating a new branch for the change
+3. Working on the change
+4. Opening a pull request
