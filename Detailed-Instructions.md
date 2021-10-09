@@ -37,6 +37,7 @@ If you've set up your repository before, follow these instructions to update you
 - You're all set: nothing needs to be done.
 
 # 2. Branching
+> With Git, we can create branches to separate lines of development.
 
 # 3. Working on the challenge
 
