@@ -24,7 +24,7 @@ After forking the repository, you will be taken to your fork. Click `Code` and c
 > If your copy is called a fork of the original, the original is called the *upstream* of your fork.
 
 If you've set up your repository before, follow these instructions to update your fork with the latest commits from upstream.
-(Skip this if you just followed the previous section's instructions, since you already have the latest commits.)
+(If you just followed the previous section's instructions, skip this since you already have the latest commits.)
 
 - Go to your fork's page on Github.
 
