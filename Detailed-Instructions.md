@@ -77,6 +77,7 @@ Now you can start working on the challenge!
 ![Compare & pull request](https://i.imgur.com/feRNkPO.png)
 - You will be redirected to a page where you can add a title and comment to the pull request.
 When you're ready, click `Create pull request`.
+- You're done!
 
 ## Epilogue
 Congratulations, you have learned the GitHub Standard Fork & Pull Request Workflow! As mentioned earlier, this method is used by many open-source contributors. In general, it can be summed up as:
