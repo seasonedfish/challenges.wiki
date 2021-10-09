@@ -2,7 +2,7 @@
 If you haven't set up your repository before, follow these instructions to get started.
 
 ## Forking
-> When you *fork* this repository, you create your own copy of it on Github. This copy is called a *fork*.
+> When you *fork* this repository, you create your own copy of it on Github. "Fork" is also a noun; your copy is a fork of the original.
 
 Click the `Fork` button.
 ![Fork button](https://i.imgur.com/mNwxW69.png)
@@ -23,12 +23,20 @@ After forking the repository, you will be taken to your fork. Click `Code` and c
 # 1. Returning setup
 If you've already set up your repository, follow these instructions to update your fork.
 
-## Merging upstream
-> If your copy is called a *fork* of the original, the original is called the *upstream* of your fork.
 - Go to your fork's page on Github.
-- If it says "This branch is x commit behind tactlessfish:master", you should sync your fork by clicking `Fetch upstream` → `Fetch and merge`.
+
+## If it says "This branch is x commit behind tactlessfish:master"
+> If your copy is called a fork of the original, the original is called the *upstream* of your fork.
+> In this case, tactlessfish:master is the upstream of your fork, and it's gotten some commits since you forked it.
+> We want those updates in your fork.
+
+- Sync your fork by clicking `Fetch upstream` → `Fetch and merge`.
 ![Fetch and merge](https://i.imgur.com/SkZS8OG.png)
-- If it says "This branch is even with tactlessfish:master", you don't need to do anything.
+- Then, in Eclipse, right-click the root directory (`challenges`) and clicking `Team` → `Pull`.
+
+## If it says "This branch is even with tactlessfish:master"
+- You're all set: nothing needs to be done.
+
 # 2. Branching
 
 # 3. Working on the challenge
