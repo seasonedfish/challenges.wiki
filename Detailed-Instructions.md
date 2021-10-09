@@ -49,6 +49,12 @@ If you've set up your repository before, follow these instructions to update you
 >
 > Read [here](https://www.atlassian.com/git/tutorials/using-branches) to learn more about branches.
 
+- In Eclipse, right click the root directory and click `Team` → `Switch To` → `New Branch...`
+- Give it a name.
+Branch names are conventionally `kebab-case` and describe the branch's goal,
+e.g. `solve-challenge1`.
+- Click `Finish`.
+
 # 3. Working on the challenge
 
 # 4. Committing and Pushing
