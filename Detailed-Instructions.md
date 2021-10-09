@@ -3,10 +3,10 @@ Here are detailed instructions on how to set up the repository and submit your s
 We will follow the GitHub Standard Fork & Pull Request Workflow,
 a method used by many open-source contributors.
 
-# 1. First-time setup
+## 1. First-time setup
 If you haven't set up your repository before, follow these instructions to get started.
 
-## Forking
+### Forking
 > When you *fork* this repository, you create your own copy of it on Github. "Fork" is also a noun; your copy is a fork of the original.
 
 - Click the `Fork` button.
