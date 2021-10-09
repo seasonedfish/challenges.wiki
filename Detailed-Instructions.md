@@ -32,7 +32,7 @@ If you've already set up your repository, follow these instructions to update yo
 
 - Sync your fork by clicking `Fetch upstream` → `Fetch and merge`.
 ![Fetch and merge](https://i.imgur.com/SkZS8OG.png)
-- Then, in Eclipse, right-click the root directory (`challenges`) and clicking `Team` → `Pull`.
+- Then, in Eclipse, right-click the root directory (`challenges`) and click `Team` → `Pull`.
 
 ## If it says "This branch is even with tactlessfish:master"
 - You're all set: nothing needs to be done.
