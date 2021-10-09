@@ -76,3 +76,5 @@ Now you can start working on the challenge!
 - Then, go to your fork's Github page.
 - Click `Compare & pull request`.
 ![Compare & pull request](https://i.imgur.com/feRNkPO.png)
+- You will be redirected to a page where you can add a title and comment to the pull request.
+When you're ready, click `Create pull request`.
