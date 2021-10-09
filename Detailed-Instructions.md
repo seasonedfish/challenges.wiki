@@ -64,7 +64,7 @@ e.g. `solve-challenge1`.
 Now you can start working on the challenge!
 
 - Complete the stub for your challenge in `src/main/java`.
-- When you wish to test your solution, find its associated test class in `src/test/java`. For example, the test class for `Challenge1.java` is `Challenge1Test.java`.
+- When you wish to test your solution, find its associated test class in `src/test/java`. For example, the test class for `Challenge1` is `Challenge1Test`.
 - Run the test class as a JUnit Test.
 - If you see 0 test failures, your solution works!
 
