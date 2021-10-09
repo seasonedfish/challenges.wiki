@@ -1,7 +1,7 @@
 Here are detailed instructions on how to set up the repository and submit your solution.
 
 We will follow the GitHub Standard Fork & Pull Request Workflow,
-a method used by open-source contributors everywhere.
+a method used by many open-source contributors.
 
 # 1. First-time setup
 If you haven't set up your repository before, follow these instructions to get started.
